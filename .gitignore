@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.manifest
+
+# VS Code
+.vscode/
+
+# Project Specific
+MoaPic_v*
+*.log
