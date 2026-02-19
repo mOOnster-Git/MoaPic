@@ -21,3 +21,4 @@ dist/
 # Project Specific
 MoaPic_v*
 *.log
+main_v*.py
