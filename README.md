@@ -7,7 +7,7 @@
 
 ## 🚀 설치 및 실행 방법
 
-[Releases](https://github.com/username/MoaPic/releases) 페이지에서 최신 버전의 `MoaPic_v4.0.0.exe` 파일을 다운로드하여 실행하세요. (설치 없이 바로 실행됩니다.)
+[Releases](https://github.com/mOOnster-Git/MoaPic/releases) 페이지에서 최신 버전의 `MoaPic_v4.0.0.exe` 파일을 다운로드하여 실행하세요. (설치 없이 바로 실행됩니다.)
 
 ## 💡 사용 가이드
 
